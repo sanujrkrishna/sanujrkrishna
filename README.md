@@ -34,18 +34,14 @@
 
 ---
 
-### GitHub Telemetry
+### Engineering Focus
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=sanujrkrishna&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanujrkrishna&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-
-</div>
+* **Local-First AI & RAG:** Building private, low-latency retrieval pipelines and agentic workflows with ChromaDB, FastAPI, and local LLMs.
+* **Applied ML & Network Security:** Multimodal feature fusion, traffic classification, and model interpretability with PyTorch and SHAP.
+* **Production Web Systems:** Typed React/TypeScript interfaces backed by tested Python APIs and automated CI/deployment workflows.
 
 ---
 
 <div align="center">
 <sub>Open to Software Engineering, Full-Stack, and AI/ML roles • <code>sanujrkrishna28@gmail.com</code></sub>
 </div>
-```[cite: 1]
